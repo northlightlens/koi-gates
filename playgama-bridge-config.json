@@ -1,13 +1,25 @@
 {
+    "disableLoadingLogo": true,
     "advertisement": {
         "minimumDelayBetweenInterstitial": 60,
         "interstitial": {
             "placementFallback": "level_completed",
-            "placements": [ { "id": "level_completed" } ]
+            "placements": [
+                {
+                    "id": "level_completed"
+                }
+            ]
         },
         "rewarded": {
             "placementFallback": "hint",
-            "placements": [ { "id": "hint" }, { "id": "lotus" } ]
+            "placements": [
+                {
+                    "id": "hint"
+                },
+                {
+                    "id": "lotus"
+                }
+            ]
         }
     }
 }
